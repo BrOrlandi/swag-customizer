@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-const email = 'developer@brorlandi.xyz'
+const email = 'developer@brorlandi.com'
 const subject = 'Contratar a Solução — Swag Customizer'
 const body = 'Olá, Bruno!\r\n\r\nTenho interesse em contratar a solução Swag Customizer para minha empresa.\r\n\r\nNome:\r\nEmpresa:\r\nO que precisamos personalizar:\r\nQuantidade estimada:\r\nPrazo desejado:\r\n\r\nPodemos conversar sobre personalização, implantação e valores?\r\n\r\nObrigado!'
 const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
